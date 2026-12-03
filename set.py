@@ -209,12 +209,12 @@
 # print(f"Is 6 not in my_set? {6 not in my_set}") 
 
 
-#Is 3 in my_set? false
-#Is 6 not in my_set? true
+# Is 3 in my_set? false
+# Is 6 not in my_set? true
 
 
 # print(f"Is 2in my_set? {2 in my_set}")   #
-#Is 2in my_set? true
+# Is 2in my_set? true
 
 # print(f"Is 8 not in my_set? {8not in my_set}")
 #  Is 8 not in my_set?  false
@@ -222,12 +222,81 @@
 
 
 
+#UNION
+
+
+# a={1,2,3,4,5,}
+# b={1,3,4,7,8,}
+
+# print(a|b)
+
+# {1,2,3,4,5,7,8}
+
+
+# print(a.union(b))
+# {1,2,3,4,5,7,8}
+
+
+# set_a = {1, 2, 3, 4}
+# set_b = {3, 4, 5, 6}
+
+# print(set_a.union( set_b ))
+
+#{1, 2 ,3 ,4 ,5 6}
+
+
+# Write a program to iterate through a set and print each element multiplied by 10
+
+
+# s={1, 2, 3, 4}
+# for x in s:
+#     print(x*10)
+
+
+# Write a program to find the sum of all numbers in a set using a for loop.
+# A={34,45,56,67,78}
+# sum=0
+# for x in A:
+#     sum=x+sum
+# print(sum)    
 
 
 
+# Given a set of strings, use a loop to count how many elements have length greater than 4
+
+
+# A={"fsgsg","shdgsdjah", "fdg","xghd", "praveen"}
+# count=0
+# for x in A:
+#     if len(x)>4:
+#         count +=1
+# print(count)    
+# 
+# 
+# 
+# Write a program to filter out all odd numbers into a new set using a loop.
+# 
+# numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+
+# A= set()
+
+# for x in numbers:
+#     if x % 2 != 0:
+#         A.add(x)
+
+# print(A) 
 
 
 
+# Given a list of sets, combine (union) all of them into a single set using a loop
+
+
+# A=[{1,2,3,4,5,},{2,3,4,6,7},{3,5,7,8,9}]
+
+# B=set()
+# for x in A:
+#     B.update(x)
+# print(B)    
 
 
 
