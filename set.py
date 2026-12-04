@@ -245,6 +245,10 @@
 #{1, 2 ,3 ,4 ,5 6}
 
 
+
+# with loop question
+
+
 # Write a program to iterate through a set and print each element multiplied by 10
 
 
@@ -297,6 +301,27 @@
 # for x in A:
 #     B.update(x)
 # print(B)    
+
+
+# without loop question 
+
+
+# How do you find the total number of unique elements inside a set?
+#in 
+
+# Given two sets, how do you find elements common to both?
+#.intersection
+
+#How do you add a single element and multiple elements at once
+
+#.add()
+
+#How do you remove an element without raising an error if it doesn't exist
+#.remove()
+
+
+
+
 
 
 
